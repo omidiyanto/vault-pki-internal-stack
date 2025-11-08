@@ -1,0 +1,13 @@
+variable "pki_int_path" { type = string }
+variable "int_ca_description" { type = string }
+variable "int_ca_common_name" { type = string }
+variable "intermediate_cert_name" { type = string }
+variable "role_name" { type = string }
+variable "int_cert_ttl" { type = number }
+variable "server_cert_ttl" { type = number }
+variable "server_cert_max_ttl" { type = number }
+variable "key_type" { type = string }
+variable "key_bits" { type = number }
+variable "cert_issuer_policy_name" { type = string }
+variable "root_pki_backend" { type = string }
+variable "root_issuer_ref" { type = string }

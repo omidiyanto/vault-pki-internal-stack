@@ -1,0 +1,10 @@
+variable "vault_addr" { type = string }
+variable "root_ca_common_name" { type = string }
+variable "pki_path" { type = string }
+variable "root_cert_name" { type = string }
+variable "root_cert_ttl" { type = number }
+variable "server_cert_ttl" { type = number }
+variable "key_type" { type = string }
+variable "key_bits" { type = number }
+variable "root_ca_description" { type = string }
+variable "pki_policy_name" { type = string }

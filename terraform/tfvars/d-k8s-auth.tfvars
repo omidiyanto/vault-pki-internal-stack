@@ -1,0 +1,10 @@
+enable_k8s_auth=true
+clusters = [
+    {
+      "name": "omik8s",
+      "vault_auth_path": "omik8s",
+      "kubernetes_host": "https://192.168.0.220:6443",
+      "kubernetes_ca_cert_path": "k8s_ca_certs/omik8s.ca.crt",
+      "token_reviewer_jwt_content": "eyJhbGciOiJSUzI1NiIsImtpZCI6IlBvLWRhczFNdnBLSkhibnVSVjhiM1ZLc3BNRUVva0VjRWl6Y05ndU9LclkifQ.eyJpc3MiOiJrdWJlcm5ldGVzL3NlcnZpY2VhY2NvdW50Iiwia3ViZXJuZXRlcy5pby9zZXJ2aWNlYWNjb3VudC9uYW1lc3BhY2UiOiJrdWJlLXN5c3RlbSIsImt1YmVybmV0ZXMuaW8vc2VydmljZWFjY291bnQvc2VjcmV0Lm5hbWUiOiJ2YXVsdC1hdXRoLXRva2VuIiwia3ViZXJuZXRlcy5pby9zZXJ2aWNlYWNjb3VudC9zZXJ2aWNlLWFjY291bnQubmFtZSI6InZhdWx0LWF1dGgiLCJrdWJlcm5ldGVzLmlvL3NlcnZpY2VhY2NvdW50L3NlcnZpY2UtYWNjb3VudC51aWQiOiI3NDI4OTdiMC01MGNmLTQxMzAtYmUzNi1kMmFlMjI3YTA0YjUiLCJzdWIiOiJzeXN0ZW06c2VydmljZWFjY291bnQ6a3ViZS1zeXN0ZW06dmF1bHQtYXV0aCJ9.VsNBCNZM3mQO9eHnYz-On74qqXDHb_mk14uqp-D3uhP9zxUzxepLpIrydsGuExAiI4UjV7cXaXH_gRubYRNub7y_r5n-8-7gg_iHIpPWSD4pgb_PN3oaACgdYYhrWXZgcKKUQtEfDTS6_QjW9sxGONPY4vjlo3J0jXzo5-rihIDHXgD4gxVsdEFCoPC18mdakq4qfpBi3NBupWFmm-GhVmLn54uhuDlscuqzh4Yb8rKf0eywZ1bmtnokfgRe0ZYALkaERYmBcmEITwbIy8wNO4Yg-ftT0otsvvJf1DtEOY5846fOKzdEpoDYbnP-lqTSumC2pX_wcxFbDnlbSaRMmg"
+    }
+  ]
